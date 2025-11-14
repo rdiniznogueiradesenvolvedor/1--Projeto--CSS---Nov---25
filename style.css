@@ -1,0 +1,146 @@
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  margin-top: 47px;
+  margin-left: 42px;
+}
+
+.link-header {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  text-align: center;
+  letter-spacing: 0.88px;
+  color: #17233d;
+  margin-right: 32px;
+  cursor: pointer;
+}
+
+.button-sing-up {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 1px;
+  background-color: rgb(10, 228, 10);
+  color: white;
+  border: 1px solid #4cb538;
+  cursor: pointer;
+  width: 124px;
+  height: 51px;
+  border-radius: 6px;
+  border: none;
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 84px;
+  padding: 80px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+img {
+  width: 595px;
+  height: 500px;
+  margin-top: 163px;
+  margin-left: 121px;
+}
+
+section {
+  display: inline-block;
+  margin-left: 200px;
+  width: 500px;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 62px;
+  line-height: 82px;
+  letter-spacing: 1px;
+  color: #17233d;
+}
+
+p {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 33px;
+  letter-spacing: 0.5px;
+  color: #4b505a;
+  width: 493px;
+  margin-top: 47px;
+  margin-bottom: 55px;
+}
+
+.button-learn-more {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 27px;
+  letter-spacing: 1px;
+  color: rgb(10, 228, 10);
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+@media screen and (max-width: 900px) {
+  header {
+    padding: 20px;
+    margin: 0;
+  }
+
+  .link-header {
+    display: none;
+  }
+
+  .button-sing-up {
+    width: 91px;
+    height: 31px;
+  }
+
+  main {
+    flex-direction: column-reverse;
+    padding: 20px;
+    gap: 40px;
+  }
+
+  img {
+    width: 91%;
+    height: 400px;
+    height: auto;
+    margin: 0;
+  }
+
+  section {
+    text-align: center;
+    margin: 0;
+    width: 100%;
+  }
+
+  h1 {
+    font-size: 30px;
+    line-height: 30px;
+    letter-spacing: 0.6px;
+    text-align: center;
+    margin-top: 80px;
+    width: 340px;
+  }
+
+  p {
+    width: 100%;
+    width: 340px;
+    margin: 20px auto;
+    text-align: center;
+  }
+
+  .button-learn-more {
+    width: 112px;
+    height: 27px;
+  }
+}
